@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.luckywenergames.intoodeep'
+ compileSdk 35
+ defaultConfig { applicationId 'com.luckywenergames.intoodeep'; minSdk 23; targetSdk 34; versionCode 13; versionName '0.13' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
